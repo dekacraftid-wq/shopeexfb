@@ -369,7 +369,13 @@
       .head-nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
       .head-cta { padding: 10px 20px; font-size: .93rem; }
       section[id], aside[id] { scroll-margin-top: 24px; }
-      @media (max-width: 860px) { .head-nav { display: none; } .head-cta { margin-left: auto; } }
+      @media (max-width: 860px) {
+        .brand { flex-wrap: wrap; }
+        .head-cta { margin-left: auto; padding: 8px 14px; font-size: .85rem; }
+        .head-nav { order: 3; flex-basis: 100%; margin-left: 0; overflow-x: auto; white-space: nowrap; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+        .head-nav::-webkit-scrollbar { display: none; }
+        .head-nav a { flex: none; padding: 6px 0; font-size: .9rem; }
+      }
     </style>
   </head>
   <body>
